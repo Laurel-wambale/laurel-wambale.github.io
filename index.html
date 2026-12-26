@@ -183,6 +183,9 @@ gap:10px;
 .card .tag{font-size:13px;color:var(--mute)}
 .card a{margin-top:auto;font-weight:500;color:var(--acc)} /* auto = lien poussé en bas de la carte */
 .card[hidden]{display:none} /* une carte « cachée » par le filtre disparaît */
+.cv-frame{width:100%;height:760px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 18px 45px rgba(2,12,27,.14)}
+.cv-actions{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+@media(max-width:640px){.cv-frame{height:680px}}
 /* --- Contact et pied de page --- */
 .links{display:flex;gap:12px;flex-wrap:wrap}
 footer{padding:32px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
@@ -206,6 +209,7 @@ html{scroll-behavior:auto}
 <nav aria-label="Navigation principale">
 <a href="#apropos" data-i18n="nav_about">À propos</a>
 <a href="#projets" data-i18n="nav_projects">Projets</a>
+<a href="#cv" data-i18n="nav_cv">CV</a>
 <a href="#contact" data-i18n="nav_contact">Contact</a>
 </nav>
 </header>
@@ -276,6 +280,14 @@ POUR AJOUTER UN PROJET : copie une carte entière, change data-c, le titre, la d
 </article>
 </div>
 </section>
+<section id="cv">
+<h2 data-i18n="cv_title">Mon CV</h2>
+<div class="cv-actions">
+<a class="btn main" href="cv.html" target="_blank" rel="noopener noreferrer" data-i18n="cv_open">Ouvrir le CV</a>
+<a class="btn" href="cv.html" download data-i18n="cv_download">Télécharger le CV</a>
+</div>
+<iframe class="cv-frame" src="cv.html" title="CV de Laurel Wambale" loading="lazy"></iframe>
+</section>
 <section id="contact">
 <h2 data-i18n="contact_title">Me joindre</h2>
 <div class="links">
@@ -302,7 +314,7 @@ POUR AJOUTER UN PROJET : copie une carte entière, change data-c, le titre, la d
 
 var T={
     fr:{
-        nav_about:"À propos",nav_projects:"Projets",
+        nav_about:"À propos",nav_projects:"Projets",nav_cv:"CV",cv_title:"Mon CV",cv_open:"Ouvrir le CV",cv_download:"Télécharger le CV",
         hero_title:"J’automatise, je protège, je construis avec l’IA.",
         hero_lead:"Étudiant en informatique appliquée à l’Université de Moncton. Je travaille sur l’intelligence artificielle, la cybersécurité et l’automatisation.",
         about_title:"À propos",
@@ -321,7 +333,7 @@ var T={
         contact_github:"GitHub",contact_linkedin:"LinkedIn",contact_instagram:"Instagram",contact_youtube:"YouTube",
     },
     en:{
-        nav_about:"About",nav_projects:"Projects",
+        nav_about:"About",nav_projects:"Projects",nav_cv:"Resume",cv_title:"My resume",cv_open:"Open resume",cv_download:"Download resume",
         hero_title:"I automate, I protect, I build with AI.",
         hero_lead:"Student in applied computer science at the University of Moncton. I work on artificial intelligence, cybersecurity and automation.",
         about_title:"About",
