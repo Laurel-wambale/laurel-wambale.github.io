@@ -186,6 +186,10 @@ gap:10px;
 .cv-frame{width:100%;height:760px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 18px 45px rgba(2,12,27,.14)}
 .cv-actions{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}
 @media(max-width:640px){.cv-frame{height:680px}}
+.socials{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.social-link{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border:2px solid var(--acc);border-radius:50%;background:var(--panel);backdrop-filter:blur(14px);transition:transform .18s ease,box-shadow .18s ease}
+.social-link:hover{transform:translateY(-2px);box-shadow:0 12px 28px var(--glow1)}
+.social-link img{width:26px;height:26px;display:block}
 /* --- Contact et pied de page --- */
 .links{display:flex;gap:12px;flex-wrap:wrap}
 footer{padding:32px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
@@ -282,24 +286,20 @@ POUR AJOUTER UN PROJET : copie une carte entière, change data-c, le titre, la d
 </section>
 <section id="cv">
 <h2 data-i18n="cv_title">Mon CV</h2>
+<p data-i18n="cv_hidden_text">Mon CV complet est disponible en français et en anglais. Choisis une version pour l’ouvrir.</p>
 <div class="cv-actions">
-<a class="btn main" href="cv.html" target="_blank" rel="noopener noreferrer" data-i18n="cv_open">Ouvrir le CV</a>
-<a class="btn" href="cv.html" download data-i18n="cv_download">Télécharger le CV</a>
+<a class="btn main" href="cv-fr.html" target="_blank" rel="noopener noreferrer" data-i18n="cv_open_fr">CV complet — Français</a>
+<a class="btn" href="cv-en.html" target="_blank" rel="noopener noreferrer" data-i18n="cv_open_en">Complete resume — English</a>
 </div>
-<iframe class="cv-frame" src="cv.html" title="CV de Laurel Wambale" loading="lazy"></iframe>
 </section>
 <section id="contact">
 <h2 data-i18n="contact_title">Me joindre</h2>
-<div class="links">
-
-<!-- Remplace TON-PSEUDO par tes vrais noms d'utilisateur ( cad par les noms que tu souhaites , ca doit etre tes comptes) -->
-<a class="btn" href="https://github.com/Laurel-wambale" target="_blank" rel="noopener noreferrer" data-i18n="contact_github">GitHub</a>
-<a class="btn" href="https://www.linkedin.com/in/laurel-wambale-577235376/" target="_blank" rel="noopener noreferrer" data-i18n="contact_linkedin">LinkedIn</a>
-<a class="btn" href="https://www.instagram.com/Laurel_gift_" target="_blank" rel="noopener noreferrer" data-i18n="contact_instagram">Instagram</a>
-<a class="btn" href="https://www.YouTube.com/@laurelwambaledevX" target="_blank" rel="noopener noreferrer" data-i18n="contact_youtube">YouTube</a>
-<!-- mailto: ouvre l'application courriel du visiteur -->
-<a class="btn main" href="mailto:laurelwambale053@gmail.com" data-i18n="contact_email">Écrire un courriel</a>
-
+<div class="links socials" aria-label="Réseaux sociaux">
+<a class="social-link" href="https://github.com/Laurel-wambale" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="https://cdn.simpleicons.org/github/245BFF" alt=""></a>
+<a class="social-link" href="https://www.linkedin.com/in/laurel-wambale-577235376/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt=""></a>
+<a class="social-link" href="https://www.instagram.com/Laurel_gift_" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt=""></a>
+<a class="social-link" href="https://www.youtube.com/@laurelwambaledevX" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt=""></a>
+<a class="social-link" href="mailto:laurelwambale053@gmail.com" aria-label="Courriel" title="Courriel"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt=""></a>
 </div>
 </section>
 </main>
@@ -314,7 +314,7 @@ POUR AJOUTER UN PROJET : copie une carte entière, change data-c, le titre, la d
 
 var T={
     fr:{
-        nav_about:"À propos",nav_projects:"Projets",nav_cv:"CV",cv_title:"Mon CV",cv_open:"Ouvrir le CV",cv_download:"Télécharger le CV",
+        nav_about:"À propos",nav_projects:"Projets",nav_cv:"CV",cv_title:"Mon CV",cv_hidden_text:"Mon CV complet est disponible en français et en anglais. Choisis une version pour l’ouvrir.",cv_open_fr:"CV complet — Français",cv_open_en:"Complete resume — English",
         hero_title:"J’automatise, je protège, je construis avec l’IA.",
         hero_lead:"Étudiant en informatique appliquée à l’Université de Moncton. Je travaille sur l’intelligence artificielle, la cybersécurité et l’automatisation.",
         about_title:"À propos",
@@ -333,7 +333,7 @@ var T={
         contact_github:"GitHub",contact_linkedin:"LinkedIn",contact_instagram:"Instagram",contact_youtube:"YouTube",
     },
     en:{
-        nav_about:"About",nav_projects:"Projects",nav_cv:"Resume",cv_title:"My resume",cv_open:"Open resume",cv_download:"Download resume",
+        nav_about:"About",nav_projects:"Projects",nav_cv:"Resume",cv_title:"My resume",cv_hidden_text:"My complete resume is available in French and English. Choose a version to open it.",cv_open_fr:"CV complet — Français",cv_open_en:"Complete resume — English",
         hero_title:"I automate, I protect, I build with AI.",
         hero_lead:"Student in applied computer science at the University of Moncton. I work on artificial intelligence, cybersecurity and automation.",
         about_title:"About",
