@@ -25,16 +25,10 @@ Pour changer le look du site, il suffit de modifier ces valeurs. */
     .lang button[aria-pressed="true"]{background:var(--acc);color:var(--acc);border-color:var(--acc)}
     /*:root{ */ /* variables de couleur */
     :root{
-    --bg:#010b16d6; /* couleur du fond /
-    --panel:#fff; /* fond des cartes /
-    --ink:#14213D; /* couleur du texte /
-    --mute:#55607A; /* texte secondaire (plus pâle) */
-    --line:#CBD5E4; /* couleur des bordures /
-    --acc:#2F5BFF; /* couleur d'accent (boutons, liens) */
-    --acc-ink:#fff; /* texte sur fond d'accent /
-    --sig:#E8A100; /* petit détail jaune du « terminal » */
+    --bg:#EEF4FF;--panel:rgba(255,255,255,.82);--ink:#101B33;--mute:#52617D;
+    --line:rgba(47,91,255,.24);--acc:#245BFF;--acc-ink:#fff;--sig:#E8A100;
+    --grid:rgba(36,91,255,.10);--glow1:rgba(0,212,255,.28);--glow2:rgba(124,58,237,.22);--glow3:rgba(0,255,170,.16);
     box-sizing:border-box;
-/* Les deux lignes suivantes évitent que le contenu passe sous l'encoche des téléphones */
 padding-top:env(safe-area-inset-top,0px);
 padding-bottom:env(safe-area-inset-bottom,0px);
 }
@@ -42,15 +36,15 @@ padding-bottom:env(safe-area-inset-bottom,0px);
 on remplace les couleurs par des versions foncées */
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]){
---bg:#0F1626;--panel:#172036;--ink:#E8EDF7;--mute:#9AA8C4;
---line:#2f3e64;--acc:#7C9BFF;--acc-ink:#0F1626;--sig:#F5B82E;
+--bg:#050B18;--panel:rgba(13,27,52,.78);--ink:#EAF2FF;--mute:#A9BAD6;
+--line:rgba(96,165,250,.30);--acc:#5EEAD4;--acc-ink:#04211D;--sig:#F5B82E;--grid:rgba(94,234,212,.09);--glow1:rgba(0,212,255,.30);--glow2:rgba(124,58,237,.34);--glow3:rgba(0,255,170,.18);
 color-scheme:dark;
 }
 }
 /* Même chose si on force le mode sombre avec data-theme="dark" */
 :root[data-theme="dark"]{
---bg:#0F1626;--panel:#172036;--ink:#E8EDF7;--mute:#9AA8C4;
---line:#2A3757;--acc:#7C9BFF;--acc-ink:#0F1626;--sig:#F5B82E;
+--bg:#050B18;--panel:rgba(13,27,52,.78);--ink:#EAF2FF;--mute:#A9BAD6;
+--line:rgba(96,165,250,.30);--acc:#5EEAD4;--acc-ink:#04211D;--sig:#F5B82E;--grid:rgba(94,234,212,.09);--glow1:rgba(0,212,255,.30);--glow2:rgba(124,58,237,.34);--glow3:rgba(0,255,170,.18);
 color-scheme:dark;
 }
 html{
@@ -62,11 +56,19 @@ scroll-behavior:smooth; /* défilement doux quand on clique sur un lien du menu 
 (sinon les calculs de taille deviennent compliqués) */
 body{
 margin:0; /* enlève la marge par défaut du navigateur */
-background:var(--bg); /* var(--bg) = utilise la variable définie plus haut */
+min-height:100vh;
+background:radial-gradient(circle at 12% 8%,var(--glow1),transparent 34rem),radial-gradient(circle at 88% 18%,var(--glow2),transparent 36rem),radial-gradient(circle at 55% 92%,var(--glow3),transparent 34rem),linear-gradient(145deg,var(--bg),var(--bg));
+background-attachment:fixed;position:relative;overflow-x:hidden;
 color:var(--ink);
 font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;
 /* taille 17px / hauteur de ligne 1.6 / police (avec police de secours si elle ne charge pas) */
 }
+/* Fond tech : grille de circuit + halos lumineux, sans image externe */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px),radial-gradient(circle,var(--acc) 1.2px,transparent 1.8px);background-size:44px 44px,44px 44px,176px 176px;background-position:0 0,0 0,22px 22px;mask-image:linear-gradient(to bottom,black 0%,rgba(0,0,0,.72) 55%,rgba(0,0,0,.38) 100%)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;background:linear-gradient(115deg,transparent 0 42%,var(--glow1) 50%,transparent 58%),linear-gradient(25deg,transparent 0 62%,var(--glow2) 72%,transparent 82%);filter:blur(28px)}
+.wrap{position:relative;z-index:1}
+.card,.log,.skills li,.filters button,.lang button{backdrop-filter:blur(14px);box-shadow:0 18px 45px rgba(2,12,27,.12)}
+.hero h1{text-shadow:0 0 34px var(--glow1)}
 h1,h2,h3{
 font-family:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;
 line-height:1.1; /* lignes de titres serrées */
