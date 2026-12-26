@@ -231,12 +231,12 @@ rel="noopener noreferrer" : protège ton site contre des failles de sécurité l
 <h2 data-i18n="about_title">À propos</h2>
 <div class="about">
 <div>
-<p>Je m’appelle Laurel WAMBALE. J’étudie à l’Université de Moncton, au Canada, et je passe mon temps à relier trois sujets : l’IA qui comprend, la sécurité qui protège et l’automatisation qui fait gagner du temps.</p>
-<p>Je construis ce portfolio pour montrer ce que je sais faire : du code, des projets concrets et une façon de résoudre les problèmes.</p>
+<p data-i18n="about_p1">Je m’appelle Laurel WAMBALE. J’étudie à l’Université de Moncton, au Canada, et je passe mon temps à relier trois sujets : l’IA qui comprend, la sécurité qui protège et l’automatisation qui fait gagner du temps.</p>
+<p data-i18n="about_p2">Je construis ce portfolio pour montrer ce que je sais faire : du code, des projets concrets et une façon de résoudre les problèmes.</p>
 </div>
 <!-- ul = liste à puces ; li = un élément de la liste. Ajoute tes propres compétences ici -->
 <ul class="skills" aria-label="Compétences">
-<li>Python</li><li>C++</li></li><li>JavaScript</li><li>Git et GitHub</li><li>Linux</li><li>Sécurité réseau</li><li>Scripts d’automatisation</li><li>Apprentissage automatique</li>
+<li>Python</li><li>C++</li></li><li>JavaScript</li><li data-i18n="skill_git">Git et GitHub</li><li>Linux</li><li data-i18n="skill_network">Sécurité réseau</li><li data-i18n="skill_scripts">Scripts d’automatisation</li><li data-i18n="skill_ml">Apprentissage automatique</li>
 </ul>
 </div>
 </section>
@@ -245,32 +245,32 @@ rel="noopener noreferrer" : protège ton site contre des failles de sécurité l
 <!-- Boutons de filtre. data-f = « catégorie » lue par le JavaScript.
 aria-pressed indique quel bouton est actif -->
 <div class="filters" role="group" aria-label="Filtrer par domaine">
-<button type="button" data-f="all" aria-pressed="true">Tous</button>
+<button type="button" data-f="all" aria-pressed="true" data-i18n="filter_all">Tous</button>
 <button type="button" data-f="ia" aria-pressed="false">IA</button>
-<button type="button" data-f="cyber" aria-pressed="false">Cybersécurité</button>
-<button type="button" data-f="auto" aria-pressed="false">Automatisation</button>
+<button type="button" data-f="cyber" aria-pressed="false" data-i18n="filter_cyber">Cybersécurité</button>
+<button type="button" data-f="auto" aria-pressed="false" data-i18n="filter_auto">Automatisation</button>
 </div>
 <div class="grid">
 <!-- Chaque projet = une « carte » (article).
 data-c = la catégorie du projet, comparée à data-f du bouton.
 POUR AJOUTER UN PROJET : copie une carte entière, change data-c, le titre, la description et le lien -->
 <article class="card" data-c="ia">
-<span class="tag">IA · exemple à remplacer</span>
-<h3>Assistant d’étude</h3>
-<p>Un outil qui résume des cours et génère des questions de révision.</p>
-<a href="https://github.com/Laurel-wambale/projet-ia" target="_blank" rel="noopener noreferrer" data-i18n="project_view_code">Voir le code</a>
+<span class="tag" data-i18n="project1_tag">IA · exemple à remplacer</span>
+<h3 data-i18n="project1_title">Assistant d’étude</h3>
+<p data-i18n="project1_desc">Un outil qui résume des cours et génère des questions de révision.</p>
+<a href="https://github.com/Laurel-wambale?tab=repositories" target="_blank" rel="noopener noreferrer" data-i18n="projects_view_code">Voir le code</a>
 </article>
 <article class="card" data-c="cyber">
-<span class="tag">Cybersécurité · exemple à remplacer</span>
-<h3>Scanner de ports</h3>
-<p>Un script Python qui détecte les ports ouverts sur mon propre réseau de test.</p>
-<a href="https://github.com/Laurel-wambale/projet-cyber" target="_blank" rel="noopener noreferrer">Voir le code</a>
+<span class="tag" data-i18n="project2_tag">Cybersécurité · exemple à remplacer</span>
+<h3 data-i18n="project2_title">Scanner de ports</h3>
+<p data-i18n="project2_desc">Un script Python qui détecte les ports ouverts sur mon propre réseau de test.</p>
+<a href="https://github.com/Laurel-wambale?tab=repositories" target="_blank" rel="noopener noreferrer" data-i18n="projects_view_code">Voir le code</a>
 </article>
 <article class="card" data-c="auto">
-<span class="tag">Automatisation · exemple à remplacer</span>
-<h3>Rapports automatiques</h3>
-<p>Un programme qui collecte des données et envoie un rapport chaque semaine.</p>
-<a href="https://github.com/Laurel-wambale/projet-auto" target="_blank" rel="noopener noreferrer">Voir le code</a>
+<span class="tag" data-i18n="project3_tag">Automatisation · exemple à remplacer</span>
+<h3 data-i18n="project3_title">Rapports automatiques</h3>
+<p data-i18n="project3_desc">Un programme qui collecte des données et envoie un rapport chaque semaine.</p>
+<a href="https://github.com/Laurel-wambale?tab=repositories" target="_blank" rel="noopener noreferrer" data-i18n="projects_view_code">Voir le code</a>
 </article>
 </div>
 </section>
@@ -280,11 +280,11 @@ POUR AJOUTER UN PROJET : copie une carte entière, change data-c, le titre, la d
 
 <!-- Remplace TON-PSEUDO par tes vrais noms d'utilisateur ( cad par les noms que tu souhaites , ca doit etre tes comptes) -->
 <a class="btn" href="https://github.com/Laurel-wambale" target="_blank" rel="noopener noreferrer" data-i18n="contact_github">GitHub</a>
-<a class="btn" href="https://www.linkedin.com/in/Laurel wambale" target="_blank" rel="noopener noreferrer" data-i18n="contact_linkedin">LinkedIn</a>
+<a class="btn" href="https://www.linkedin.com/in/laurel-wambale-577235376/" target="_blank" rel="noopener noreferrer" data-i18n="contact_linkedin">LinkedIn</a>
 <a class="btn" href="https://www.instagram.com/Laurel_gift_" target="_blank" rel="noopener noreferrer" data-i18n="contact_instagram">Instagram</a>
 <a class="btn" href="https://www.YouTube.com/@laurelwambaledevX" target="_blank" rel="noopener noreferrer" data-i18n="contact_youtube">YouTube</a>
 <!-- mailto: ouvre l'application courriel du visiteur -->
-<a class="btn main" href="mailto:ton.courriel@exemple.com" data-i18n="contact_email">Écrire un courriel</a>
+<a class="btn main" href="mailto:laurelwambale053@gmail.com" data-i18n="contact_email">Écrire un courriel</a>
 
 </div>
 </section>
@@ -308,6 +308,15 @@ var T={
         projects_view_code:"Voir le code",
         contact_title:"Me joindre",
         contact_email:"Écrire un courriel",
+        nav_contact:"Contact",projects_button:"Voir mes projets",
+        about_p1:"Je m’appelle Laurel WAMBALE. J’étudie à l’Université de Moncton, au Canada, et je passe mon temps à relier trois sujets : l’IA qui comprend, la sécurité qui protège et l’automatisation qui fait gagner du temps.",
+        about_p2:"Je construis ce portfolio pour montrer ce que je sais faire : du code, des projets concrets et une façon de résoudre les problèmes.",
+        skill_git:"Git et GitHub",skill_network:"Sécurité réseau",skill_scripts:"Scripts d’automatisation",skill_ml:"Apprentissage automatique",
+        filter_all:"Tous",filter_cyber:"Cybersécurité",filter_auto:"Automatisation",
+        project1_tag:"IA · exemple à remplacer",project1_title:"Assistant d’étude",project1_desc:"Un outil qui résume des cours et génère des questions de révision.",
+        project2_tag:"Cybersécurité · exemple à remplacer",project2_title:"Scanner de ports",project2_desc:"Un script Python qui détecte les ports ouverts sur mon propre réseau de test.",
+        project3_tag:"Automatisation · exemple à remplacer",project3_title:"Rapports automatiques",project3_desc:"Un programme qui collecte des données et envoie un rapport chaque semaine.",
+        contact_github:"GitHub",contact_linkedin:"LinkedIn",contact_instagram:"Instagram",contact_youtube:"YouTube",
     },
     en:{
         nav_about:"About",nav_projects:"Projects",
@@ -318,6 +327,15 @@ var T={
         projects_view_code:"View code",
         contact_title:"Contact me",
         contact_email:"Send an email",
+        nav_contact:"Contact",projects_button:"View my projects",
+        about_p1:"My name is Laurel WAMBALE. I study at the University of Moncton, Canada, and I connect three topics: AI that understands, security that protects, and automation that saves time.",
+        about_p2:"I am building this portfolio to show what I can do: code, hands-on projects, and a practical way of solving problems.",
+        skill_git:"Git and GitHub",skill_network:"Network security",skill_scripts:"Automation scripts",skill_ml:"Machine learning",
+        filter_all:"All",filter_cyber:"Cybersecurity",filter_auto:"Automation",
+        project1_tag:"AI · example to replace",project1_title:"Study assistant",project1_desc:"A tool that summarizes course material and generates review questions.",
+        project2_tag:"Cybersecurity · example to replace",project2_title:"Port scanner",project2_desc:"A Python script that detects open ports on my own test network.",
+        project3_tag:"Automation · example to replace",project3_title:"Automatic reports",project3_desc:"A program that collects data and sends a weekly report.",
+        contact_github:"GitHub",contact_linkedin:"LinkedIn",contact_instagram:"Instagram",contact_youtube:"YouTube",
     }
 };
 
@@ -345,7 +363,7 @@ document.querySelectorAll(".lang button").forEach(function(b){
 });
 
 var saved="fr"; /* valeur par défaut */
-try{saved=localStorage.getItem("lang")||(navigator.language("en")===0?"en":"fr");}catch(e){} /* on essaie de récupérer la langue mémorisée, sinon on prend la langue du navigateur, sinon on prend le français */
+try{saved=localStorage.getItem("lang")||(navigator.language.indexOf("en")===0?"en":"fr");}catch(e){} /* on essaie de récupérer la langue mémorisée, sinon on prend la langue du navigateur, sinon on prend le français */
 setLang(saved); /* on applique la langue choisie ou par défaut */
 
 (function(){
